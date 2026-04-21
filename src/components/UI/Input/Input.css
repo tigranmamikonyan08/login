@@ -1,0 +1,30 @@
+input {
+  border-radius: 8px;
+  padding: 8px;
+  color: gray;
+  border: 1px solid gray;
+}
+
+
+label{
+  font-weight: bold;
+}
+
+.inputWrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wrongValue{
+  border: 2px solid red;
+  outline: none;
+}
+
+.errorMessage{
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: bold;
+  color: red;
+}

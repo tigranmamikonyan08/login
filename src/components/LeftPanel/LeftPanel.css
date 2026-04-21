@@ -1,0 +1,14 @@
+.leftPanel{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1, #a5b4fc, #c084fc);
+  color: white;
+  padding: 30px;
+}
+
+.leftPanel h2{
+  margin-top: 0;
+}

@@ -1,0 +1,69 @@
+.regiserForm{
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formHeader {
+  border-radius: 20px;
+  opacity: 1 !important;
+}
+
+.formHeader p{
+  color: gray;
+  font-size: 12.5px;
+}
+
+.txtWithLine {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #999;
+  margin: 15px 0;
+  font-size: 12px;
+}
+
+.txtWithLine::before,
+.txtWithLine::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.txtWithLine::before {
+  margin-right: 10px;
+}
+
+.txtWithLine::after {
+  margin-left: 10px;
+}
+
+.icons{
+  display: flex;
+  justify-content: space-around;
+
+}
+
+.icons > *:hover{
+  cursor: pointer;
+}
+
+.icons > *{
+  width: 20px;
+  height: 20px;
+}
+
+.singUpTxt{
+  font-size: 13px;
+  color: gray;
+  text-align: center;
+  margin-top: 22px;
+}
